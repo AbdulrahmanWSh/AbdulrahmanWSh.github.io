@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.atba.atba",
+      "sha256_cert_fingerprints": [
+        "87:54:7A:5F:92:D3:82:34:25:98:91:71:1E:41:10:8F:C2:07:16:1C:E4:AF:C0:AA:45:7D:CA:00:8F:3E:E1:39"
+      ]
+    }
+  }
+]
