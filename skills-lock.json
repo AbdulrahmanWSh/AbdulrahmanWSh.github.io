@@ -1,5 +1,13 @@
 {
   "skills": {
+    "ffmpeg-command": {
+      "commit": "4ac6b8b1c974cbe15d177efd8c711b49b9856b59",
+      "computedHash": "9ea117395b9d30577a59e0db2586ac729ca4d670a844e48f87034e713fc91f56",
+      "installMode": "copy",
+      "skillPath": "skills/ffmpeg-command/SKILL.md",
+      "source": "rendi-api/ffmpeg-llm",
+      "sourceType": "github"
+    },
     "figma": {
       "commit": "6f6448f485bf2d1d40f91e0e4580f519ae13808b",
       "computedHash": "8b33ef0be9ae3900b94dc6ad05b592bb8be200b1ca2b70ae74b615945f4419b2",
@@ -70,6 +78,14 @@
       "installMode": "copy",
       "skillPath": "skills/style-sampling/SKILL.md",
       "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "watch": {
+      "commit": "03ceb42f7fa2c4439aca01752118044baabffb8f",
+      "computedHash": "26c7f5055f38651b6da2649506ad34f3d98ade4b540e417acb74efbf3258bf72",
+      "installMode": "copy",
+      "skillPath": "skills/watch/SKILL.md",
+      "source": "bradautomates/claude-video",
       "sourceType": "github"
     }
   },
